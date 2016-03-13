@@ -1,1 +1,1 @@
-![alt tag](http://rubygems.org/favicon.ico)
+![textalign:center](http://rubygems.org/favicon.ico)
